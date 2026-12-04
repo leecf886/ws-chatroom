@@ -35,6 +35,7 @@ __pycache__/
 # Internal development notes
 /NOTES.md
 /AGENTS.md
+/docs/usage-notes.md
 
 # OS metadata
 Thumbs.db
