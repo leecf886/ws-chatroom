@@ -1,0 +1,42 @@
+# Runtime data and logs
+/data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# Build and packaging output
+/build/
+/dist/
+*.egg-info/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+/htmlcov/
+
+# Local environments and settings
+/.venv/
+/venv/
+/.conda/
+/.env
+/.env.*
+!/.env.example
+!/.env.sample
+/.vscode/
+/.idea/
+
+# Internal development notes
+/NOTES.md
+/AGENTS.md
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

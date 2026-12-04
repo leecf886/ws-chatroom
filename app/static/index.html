@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>公共聊天室</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script type="module" src="/static/js/main.js"></script>
+</head>
+<body>
+    <main class="workspace" id="workspace">
+        <section class="panel join-panel" id="join-panel" aria-labelledby="join-title">
+            <header class="panel-header">
+                <h1 class="panel-title" id="join-title"><span>公共聊天室</span></h1>
+                <p class="connection" id="join-status" data-state="idle" role="status"><span>未连接</span></p>
+            </header>
+            <form class="join-form" id="join-form">
+                <label class="interface-text" for="nickname">昵称</label>
+                <input id="nickname" name="nickname" placeholder="输入昵称" autocomplete="nickname"
+                    aria-describedby="join-error" autofocus>
+                <button class="action" id="join-button" type="submit"><span>加入聊天室</span></button>
+                <p class="feedback" id="join-error" role="alert"></p>
+            </form>
+        </section>
+
+        <section class="panel room-panel" id="room-panel" aria-labelledby="room-title" hidden>
+            <header class="panel-header">
+                <h1 class="panel-title" id="room-title"><span>公共聊天室</span></h1>
+                <div class="room-status" role="status">
+                    <p class="connection" data-state="connected"><span>已连接</span></p>
+                    <p class="online"><span id="online-count"></span></p>
+                </div>
+            </header>
+            <div class="message-log" id="message-log" role="log" aria-label="聊天消息" tabindex="0"></div>
+            <form class="compose-form" id="compose-form">
+                <textarea id="message" name="message" rows="1" aria-label="消息" aria-describedby="message-error"
+                    placeholder="输入消息…" disabled></textarea>
+                <button class="action" id="send-button" type="submit" disabled><span>发送</span></button>
+                <p class="feedback" id="message-error" role="alert"></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
