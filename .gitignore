@@ -32,10 +32,10 @@ __pycache__/
 /.vscode/
 /.idea/
 
-# Internal development notes
+# Internal development notes and local docs
 /NOTES.md
 /AGENTS.md
-/docs/usage-notes.md
+/docs/
 
 # OS metadata
 Thumbs.db
